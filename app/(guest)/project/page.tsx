@@ -1,5 +1,8 @@
-import { Button } from "@/components/ui/button"
-
+import { Projects } from "@/components/features/ProjectPage/Projects"
 export default function Project() {
-  return <div>Project</div>
+  return (
+    <div>
+      <Projects />
+    </div>
+  )
 }

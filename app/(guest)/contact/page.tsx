@@ -1,5 +1,9 @@
-import { Button } from "@/components/ui/button"
+import { Contacts } from "@/components/features/ContactPage/Contacts"
 
 export default function Contact() {
-  return <div>Contact</div>
+  return (
+    <div>
+      <Contacts />
+    </div>
+  )
 }

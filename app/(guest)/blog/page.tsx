@@ -1,5 +1,4 @@
-import { Button } from "@/components/ui/button"
-
-export default function Blog() {
-  return <div>Blog</div>
+import { BlogLandingContent } from "@/components/features/blog/BlogLandingContent"
+export default function BlogLandingPage() {
+  return <BlogLandingContent />
 }
